@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Montserrat Alternates", "arial";
+    background-color: #F6F5F4;
+    color: #45403D;
+}
+.center {
+    padding-left: calc(50% - 600px);
+    padding-right: calc(50% - 600px);
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #ffffff;
+}
+.main{
+    width: 586px;
+    &__title{
+        font-weight: 700;
+        font-size: 48px;
+        width: 586px;
+    }
+    &__subtitle{
+        font-weight: 600;
+        font-size: 24px;
+    }
+    &__descpr{
+        font-weight: 400;
+        font-size: 16px;
+    }
+}
